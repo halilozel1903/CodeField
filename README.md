@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/halilozel1903/CodeField/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/CodeField/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/Swift-6.2-F05138?logo=swift&logoColor=white" alt="Swift 6.2">
+  <img src="https://img.shields.io/badge/Swift-6.2%2B-F05138?logo=swift&logoColor=white" alt="Swift 6.2 or newer">
   <img src="https://img.shields.io/badge/iOS-17%2B%20%C2%B7%20Liquid%20Glass%20on%2026-000000?logo=apple" alt="iOS 17+">
   <img src="https://img.shields.io/badge/macOS-14%2B-000000?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/SPM-compatible-brightgreen" alt="Swift Package Manager">
@@ -21,7 +21,7 @@ CodeField($code, length: 6) { code in
 
 ## Screenshots
 
-Captured from the example app on an iOS 26 simulator by CI.
+Captured from the example app on an iOS 27 simulator by CI.
 
 | Verification | Error state | Styles |
 | :---: | :---: | :---: |
@@ -35,7 +35,7 @@ Captured from the example app on an iOS 26 simulator by CI.
 - 📋 **Smart paste**: `"Your code is 482-913."` fills all six boxes; grouped codes like `123 456` are joined, and other scripts' digits (`１２３`, `١٢٣`) are converted.
 - ⌫ **Backspace across boxes**, one character at a time, with the caret following along.
 - 🔒 **Secure mode** shows dots instead of characters, for PINs.
-- 🎨 **Styles**: `.boxed`, `.underline`, `.rounded` and `.glass` (Liquid Glass on iOS 26 / macOS 26, material fallback before).
+- 🎨 **Styles**: `.boxed`, `.underline`, `.rounded` and `.glass` (Liquid Glass on iOS 26+ / macOS 26+, material fallback before).
 - ▍ **Animated caret** and springy character transitions.
 - ❌ **Error state** with a shake and an error haptic; ✅ **success state** with a success haptic.
 - ♿️ **Accessible**: one VoiceOver element that reads how many characters were entered, never the code.
@@ -56,7 +56,7 @@ Or add it to `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/halilozel1903/CodeField", from: "1.0.0")
+    .package(url: "https://github.com/halilozel1903/CodeField", from: "1.1.0")
 ]
 ```
 
@@ -156,7 +156,7 @@ open CodeFieldDemo.xcodeproj
 
 ## Requirements
 
-- Xcode 26 or later (Swift 6.2 toolchain)
+- Xcode 26 or later (Swift 6.2 or newer); built and tested with Xcode 27 and Swift 6.4
 - iOS 17+ / macOS 14+ (Liquid Glass automatically on 26+)
 
 ## Contributing
